@@ -5,8 +5,8 @@
 	"Deps": [
 		{
 			"ImportPath": "github.com/julienschmidt/httprouter",
-			"Comment": "v1.1-7-g9034cff",
-			"Rev": "9034cff70da2ab5888417e40d23cd213a1587f16"
+			"Comment": "v1.3.0",
+			"Rev": "4eec211fa4e8df74ed978dc5681612131854144f"
 		},
 		{
 			"ImportPath": "github.com/rs/cors",
