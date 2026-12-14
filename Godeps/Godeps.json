@@ -10,7 +10,8 @@
 		},
 		{
 			"ImportPath": "github.com/rs/cors",
-			"Rev": "eb527c8097e0f19a3ff7b253a3fe70545070f420"
+			"Comment": "v1.11.1",
+			"Rev": "a814d7990a5449fcc211a536119d271469cc4157"
 		}
 	]
 }
